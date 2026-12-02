@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://www.arjunp.pro">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=4FC3F7&center=true&vCenter=true&multiline=true&repeat=true&width=650&height=80&lines=AI+Engineer+%C2%B7+Agents%2C+Dev+Tools+%26+AI+Products;Senior+Frontend+Engineer+%40+Qilin+Labs" alt="AI Engineer · Agents, Dev Tools & AI Products" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=4FC3F7&center=true&vCenter=true&multiline=true&repeat=true&width=650&height=80&lines=AI+Engineer+%C2%B7+Voice+AI+%26+Real-Time+Systems;Senior+Frontend+Engineer+%40+Qilin+Labs+%C2%B7+Bengaluru" alt="AI Engineer · Voice AI & Real-Time Systems" />
   </a>
 </p>
 
@@ -20,7 +20,8 @@
 <br />
 
 <p align="center">
-  I build <b>AI agents</b> and the tools they run on: a <b>browser written from scratch in Rust</b>, a <b>virtual screen for agents</b>, an <b>open-source, self-hosted Grok Bot</b>, and a <b>code reviewer measured against CodeRabbit</b>. At work, I take AI products from the first conversation through delivery.
+  As the sole engineer at Qilin Labs, Bengaluru, I built a <b>production voice AI platform</b>: AI phone agents over <b>SIP</b> on <b>Vaani</b>, our LiveKit-based voice engine, with a <b>1.3 s median turn</b>.<br />
+  I also build tools for AI agents: a <b>browser written from scratch in Rust</b>, a <b>virtual screen for agents</b>, an <b>open-source, self-hosted Grok Bot</b>, and a <b>code reviewer measured against CodeRabbit</b>.
 </p>
 
 <p align="center">
@@ -41,6 +42,20 @@
 ## Featured Projects
 
 <table>
+  <tr>
+    <td colspan="2" align="center">
+      <h3>Voice AI Platform</h3>
+      <p>AI phone agents that make and take real calls over SIP. Built solo at Qilin Labs on Vaani, our proprietary voice engine (patched LiveKit). 1.3 s median turn across 1,057 production turns; dropped agent audio cut from 4.37% to 0%.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+        <img src="https://img.shields.io/badge/LiveKit-1a1a2e?style=flat-square" alt="LiveKit" />
+        <img src="https://img.shields.io/badge/SIP-1a1a2e?style=flat-square" alt="SIP" />
+        <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
+        <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js" />
+      </p>
+      <a href="https://www.arjunp.pro/projects/voice-ai-platform.html"><img src="https://img.shields.io/badge/Case_Study-1a1a2e?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Case Study" /></a>
+    </td>
+  </tr>
   <tr>
     <td colspan="2" align="center">
       <h3>bare</h3>
